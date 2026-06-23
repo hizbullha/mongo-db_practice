@@ -1,0 +1,5 @@
+{"_id":{"$oid":"6a39f31d66e30fe2a39df8a3"},"name":"Ali","age":30,"gpa":3.1,"fullTime":true}
+{"_id":{"$oid":"6a39f45666e30fe2a39df8a4"},"name":"Ali","age":30,"gpa":3.1,"fullTime":false}
+{"_id":{"$oid":"6a39f45666e30fe2a39df8a5"},"name":"Zain","age":12,"gpa":3.4,"fullTime":false}
+{"_id":{"$oid":"6a39f45666e30fe2a39df8a6"},"name":"zak","age":13,"gpa":4,"fullTime":false}
+{"_id":{"$oid":"6a39f61866e30fe2a39df8a7"},"name":"Larry","age":32,"gpa":2.8,"dayScholar":false,"registerDate":{"$date":"2026-06-23T02:57:28.298Z"},"graduationDate":null,"courses":["bio","chem","maths"],"address":{"street":"street 39","city":"Islamabad","zipCode":12345},"fullTime":false}
